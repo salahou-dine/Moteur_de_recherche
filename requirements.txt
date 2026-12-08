@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+nltk
+networkx
+jinja2
+ipykernel
+torch                  # version CPU : pip install torch --index-url https://download.pytorch.org/whl/cpu
+sentence-transformers
+faiss-cpu
+lightgbm

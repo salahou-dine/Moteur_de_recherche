@@ -1,0 +1,35 @@
+﻿Recherche d'information dans la littérature scientifique
+MOD 7.2 (Introduction à la sciences des données), BE séances 4, 5, 6
+Enseignants : Julien Velcin (CM, BE), Antoine Becquet (BE)
+Ce document précise les consignes imposées pour ce travail.
+Consignes
+Délimitation du travail
+Pour ce projet, vous travaillerez par groupe de 3 élèves. Des groupes plus petits peuvent être autorisés même s'ils ne sont pas conseillés.
+Le projet qu'on vous demande de réaliser est un moteur de recherche qui, étant donnée une publication, retourne les articles qui en sont le plus proche sémantiquement. Pour simplifier le problème, pour une requête donnée (query), càd un article, on vous fournit 5 articles cités par celui-ci (les exemples positifs) et environ 25 articles choisis aléatoirement dans la base (les exemples négatifs). La tâche consiste alors à construire un algorithme capable de retourner les 5 citations et écarter les autres.
+A l'issue de ces trois séances, vous aurez un peu plus d'une semaine supplémentaire pour compléter ce travail.
+Date limite de rendu : 17/12/26 au soir
+Ce qui est attendu
+Le rendu consiste en 3 éléments :
+* le code Python de votre solution, code qui doit être ré-exécutable dans un autre environnement (à priori, python en version 3.14). N'oubliez pas de fournir également les bibliothèques nécessaires par ex. via un fichier requirements.txt
+* un rapport au format PDF de 5 à 8 pages qui doit présenter succinctement votre travail, les choix que vous avez faits et leurs motivations, les résultats obtenus.
+* le dépôt de vos prédictions sur l'ensemble de test du challenge.
+Le rapport doit être déposé sur la page moodle de l'enseignement. Il doit être au format PDF et faire entre 5 et 8 pages. Il présente le problème que vous attaquez et comment vous proposez d'y répondre. Il faut en particulier présenter les différentes manières de représenter les données à partir des requêtes et des candidats, si nécessaire avec une petite explication, et les approches utilisées pour classer les articles candidats. Il faut bien sûr présenter les résultats obtenus, en précisant bien les métriques employées, mener une petite discussion et conclure. Le rapport ne peut pas être rendu sous forme uniquement d'un notebook.
+Le code doit être suffisamment bien structuré et commenté pour qu'un observateur en comprenne rapidement le fonctionnement, y compris à la lumière du rapport. N'hésitez pas à le rendre disponible sur une plateforme de type git (avec le fichier README adapté) et de fournir l'url directement dans le rapport. Sinon, vous pouvez aussi fournir le code dans une archive (ZIP, TAR...) et le déposer en même temps que votre rapport, mais sans y mettre les fichiers de données.
+Il est possible de rendre un notebook (en plus du rapport) à condition que celui-ci soit succinct et très lisible (ce qui ne veut pas dire que le code intégral soit, lui, succinct).
+Le dépôt doit être réalisé sur moodle et sur le page du leaderboard de la compétition qui dépend de votre groupe :
+* Groupe TD - 1 (8h-10h du 24/11), Julien Velcin 
+* Groupe TD - 2 (10h-12h du 24/11), Julien Velcin 
+* Groupe TD - 3 (8h-10h du 24/11), Antoine Becquet 
+* Groupe TD - 4 (10h-12h du 24/11), Antoine Becquet 
+Evaluation (note)
+L'évaluation de ce travail sera réalisée selon trois critères :
+* mise en place d'une chaîne de traitement complète et reproductible pour la recherche d'information
+* capacité à maîtriser, expliquer et motiver les différents traitement mis en oeuvre
+* production d'une solution efficace dans un contexte concurrentiel
+Ces critères seront évalués tout au long du projet, en particulier sur la base du travail qui sera rendu mais aussi sur les échanges qui pourront avoir lieu durant les séances de BE. Il est en particulier prévu que l'enseignant passe interroger les différents groupes lors de la 3ème séance de BE.
+Dans une même équipe, chaque élève doit être capable de présenter le travail dans son ensemble et de répondre à toutes les questions qui lui sont posées par l'enseignant.
+Evaluation (compétences)
+En plus d'une note /20, vous serez également évalué lors de la 3ème séance de BE selon la compétence C3C3 Clôturer et Capitaliser par retour d'expérience :
+* A (remarquable si) : s'appuie sur une démarche ordonnée et pertinente d'analyse des modèles de recherche d'information mis en oeuvre, propose des graphiques adaptés pour la validation et la prédiction de ces modèles, prend l'initiative de proposer des modèles plus avancés de recherche d'information.
+* C (acquis si) : s'appuie sur une démarche ordonnée et pertinente d'analyse des modèles de recherche d'information mis en oeuvre, propose des graphiques adaptés pour la validation et la prédiction de ces modèles.
+* F (à travailler si) : met en oeuvre une démarche insuffisamment rigoureuse, propose des graphiques qui manquent de pertinence et/ou insuffisamment commentés pour valider les modèles de recherche d'information.
